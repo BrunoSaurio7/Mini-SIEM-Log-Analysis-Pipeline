@@ -127,4 +127,4 @@ Upon successful execution, the system generates the final PDF report inside:
 ## Author
 
 **Daniel Perez Vargas**  
-Computer Engineering Student | Aspiring Cybersecurity Specialist
+Computer Engineering Student
